@@ -243,7 +243,7 @@ Welcome to the VBAMemo wiki!
 	    																
 	    ActiveWorkbook.Save																
 
-------------------------------------------------------------------------------
+- - - - - - - - - >3 - - - - - - - - - - -
 
 
 Attribute VBA_ModuleType=VBAModule
