@@ -365,3 +365,26 @@ Sub copy()
 End Sub
 End Sub
 
+
+- - - - - - - - - >3 - - - - - - - - - - -
+
+Attribute VBA_ModuleType=VBAModule
+Sub Module2
+Sub Main()
+
+    'ここから実行時間のカウントを開始します
+    StartTime = Time
+
+    Application.Run "Import.xlsm!import"
+    Application.Run "Import.xlsm!backup"
+    Application.Run "Import.xlsm!copy"
+    
+    '処理時間の計算
+    StopTime = Time
+    StopTime = StopTime - StartTime
+    
+    MsgBox "処理が完了しました。所要時間は" & Minute(StopTime) & "分" & _
+           Second(StopTime) & "秒 でした！"
+
+End Sub
+End Sub
